@@ -6,3 +6,4 @@ For example: in frontend development we use Webpack to build a bundle and make s
 `app.route('/users', (req, res) => res.end([{id: 1, name: 'Joe'}])`
 1. we can use [json-server](https://www.npmjs.com/package/json-server) package. It provides simple restfull api with a lot of helpers, such as sorting, filtering, paging, etc
 1. use [Fiddler](https://www.telerik.com/fiddler) to intercept requests and set delay/provide needed response
+1. to mock websocket connections there are a lot of libraries too, for example [mock-server](https://www.npmjs.com/package/mock-websocket), [ws-server](https://www.npmjs.com/package/ws-server)
