@@ -34,7 +34,6 @@ Components
 
 Questions: 
 1. _https://projects.invisionapp.com/share/5PTH73GHSUB#/screens/379195009 - Customer details, Customer address/postcode (autocomplete)_
-1. Arrow at the top right of the card (For what? Is it clickable?)
 1. Validation (red input highlighting) when (onchange/onsave) and where should be applied (what fields should be validated, do we need additional validation messages (for example, under the input field)? Do we need to display error notifications if something went wrong?)
 1. Send button (there is such button on [24](https://projects.invisionapp.com/share/5PTH73GHSUB#/screens/379195028), but [25](https://projects.invisionapp.com/share/5PTH73GHSUB#/screens/379195029) doesn't have it)
 1. Edit with arrow ([29](https://projects.invisionapp.com/share/5PTH73GHSUB#/screens/379195034), [32](https://projects.invisionapp.com/share/5PTH73GHSUB#/screens/379195037) pages) https://projects.invisionapp.com/share/5PTH73GHSUB#/screens/379195037
